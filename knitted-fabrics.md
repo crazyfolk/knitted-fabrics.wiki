@@ -6,7 +6,7 @@ Polyester yarn-colored sewed textures: texture brilliant shading, appearance, sh
 
 Polyester weave work Fabric: This texture firmly thick, scraped area speed, fresh and versatile, if the crude material containing spandex center spun yarn, sewing can be woven into an extend denim, better adaptability. For the most part, utilized for men's pants coat.
 
-Yhao, Having 13+ years of experience serving knitting importers and brands, our knitting socks factory is specialized in [manufacturing socks](https://wholesalesocksbulk.com/) for men and women/kids socks/ sports socks/ yoga socks/ diabetic socks/ touchscreen gloves/ warm winter gloves/ work and safety gloves/ knit scarf and beanie hats, etc.
+Yhao, as one of the professional [sock manufacturers](https://wholesalesocksbulk.com/), which is specialized in manufacturing socks for men and women/kids socks/ sports socks/ yoga socks/ diabetic socks/ touchscreen gloves/ warm winter gloves/ work and safety gloves/ knit scarf and beanie hats, etc.
 
 
 Polyester sewed textures wick: texture knurled, feel thick full, great adaptability and warmth. For the most part, utilized for people coat, suits, coats, kids' garments and different textures.
